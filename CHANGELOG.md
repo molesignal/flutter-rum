@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Replay segments are gzipped like event batches when `compressRequests` is on. They need a
+  MoleSignal server that decompresses `POST /api/v1/rum/replay`; set `compressRequests: false` for an
+  older one.
+
 ## 0.4.0
 
 ### Changed

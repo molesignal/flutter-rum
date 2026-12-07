@@ -348,7 +348,7 @@ dated inside the view it happened in.
 | `maxQueueSize` / `maxQueueBytes` / `queueItemTtl` | `1000` / `32 MiB` / `24 h` | Persistent offline bounds |
 | `retryInitialDelay` / `retryMaxDelay` | `1 s` / `1 min` | Backoff |
 | `requestTimeout` / `flushTimeout` | `15 s` / `20 s` | Bounded upload and lifecycle flush |
-| `compressRequests` | `true` | gzip event batches |
+| `compressRequests` | `true` | gzip event batches and replay segments |
 | `beforeSend` | unset | Modify or drop all event kinds, including replay |
 
 URL filtering (`excludedUrls`, `allowedTracingUrls`), thresholds, diagnostics

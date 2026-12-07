@@ -320,7 +320,7 @@ RumReplayBlock(
 | `maxQueueSize` / `maxQueueBytes` / `queueItemTtl` | `1000` / `32 MiB` / `24 h` | 持久化离线队列边界 |
 | `retryInitialDelay` / `retryMaxDelay` | `1 s` / `1 min` | 退避 |
 | `requestTimeout` / `flushTimeout` | `15 s` / `20 s` | 有界请求与生命周期 flush |
-| `compressRequests` | `true` | gzip 压缩事件批次 |
+| `compressRequests` | `true` | gzip 压缩事件批次和回放分段 |
 | `beforeSend` | 未设置 | 修改或丢弃任意事件，包括 replay |
 
 还可配置 URL 过滤（`excludedUrls`、`allowedTracingUrls`）、各类阈值、诊断回调 `onError`、自定义

@@ -173,8 +173,8 @@ final class RumConfiguration {
   final Duration requestTimeout;
   final Duration flushTimeout;
 
-  /// Sends event batches with `Content-Encoding: gzip` where `dart:io` is
-  /// available.
+  /// Sends event batches and replay segments with `Content-Encoding: gzip`
+  /// where `dart:io` is available.
   final bool compressRequests;
   final Duration sessionInactivityTimeout;
   final Duration maxSessionDuration;

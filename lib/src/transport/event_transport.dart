@@ -394,9 +394,7 @@ final class EventTransport {
                 'content-type': 'application/json',
               },
               kind: kind,
-              compress:
-                  kind == RumUploadKind.events &&
-                  _configuration.compressRequests,
+              compress: _configuration.compressRequests,
             ),
           )
           .timeout(timeout);
